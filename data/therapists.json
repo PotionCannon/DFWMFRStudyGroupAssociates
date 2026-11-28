@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "name": "Travis Wilson",
+    "credentials": "Programmer",
+    "state": "TX",
+    "city": "Whitesboro",
+    "specialties": "Development and custom apps",
+    "phone": "4302621097",
+    "email": "travistcw@outlook.com",
+    "address": "620 center st park drive",
+    "description": "",
+    "id": "d355cdbc-0dd1-46ee-a282-1f7e3d235535",
+    "lat": 33.65958,
+    "lon": -96.903694
+  }
+]
