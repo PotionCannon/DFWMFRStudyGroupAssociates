@@ -8,11 +8,20 @@
     "phone": "4302621097",
     "phonePreference": "call",
     "email": "travistcw@outlook.com",
-    "address": "620 center st park drive",
-    "address2": "4322 Vinson road",
+    "address": "620 center Street park drive, Whitesboro, TX 76273, USA",
+    "address2": "4322 Vinson road, Marietta, OK 73448, USA",
     "description": "I make apps for folks who need assistance with technology.",
     "id": "d355cdbc-0dd1-46ee-a282-1f7e3d235535",
     "lat": 33.65958,
-    "lon": -96.903694
+    "lon": -96.903694,
+    "seminars": "Seminars and some other stuff can go here.",
+    "addressState": "TX",
+    "addressCity": "Whitesboro",
+    "addressStreet": "620 center Street park drive",
+    "addressZip": "76273",
+    "address2State": "OK",
+    "address2City": "Marietta",
+    "address2Street": "4322 Vinson road",
+    "address2Zip": "73448"
   }
 ]
